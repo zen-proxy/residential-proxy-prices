@@ -18,7 +18,7 @@ The lowest price each provider publishes for exactly that amount. A dash means i
 | [Evomi](https://evomi.com/pricing) | – | – | $0.49 monthly | $0.79 |
 | [IPRoyal](https://iproyal.com/residential-proxies/) | $7.00 monthly | $5.25 monthly | $4.55 monthly | $3.36 monthly |
 | [LightningProxies](https://lightningproxies.net/pricing/residential-proxies) | $4.50 | – | $2.20 | – |
-| [Webshare](https://www.webshare.io/pricing) | $3.50 monthly | – | – | – |
+| [Webshare](https://www.webshare.io/residential-proxy) | $3.50 monthly | $2.75 monthly | $2.25 monthly | $1.50 monthly |
 | [ZenProxy Residential Lite](https://zenproxy.io/proxies/residential) | $0.49 | $0.40 | $0.36 | $0.36 |
 | [ZenProxy Residential Premium](https://zenproxy.io/proxies/residential-premium) | $2.49 | $2.20 | $1.59 | $1.20 |
 
